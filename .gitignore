@@ -16,7 +16,7 @@ Thumbs.db
 *.local
 *.log
 npm-debug.log*
-=======
+
 # Logs
 logs
 *.log
